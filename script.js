@@ -8,12 +8,13 @@ import {
 } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
 
 const firebaseConfig = {
-  apiKey: "AIza....",
-  authDomain: "student-system.firebaseapp.com",
-  projectId: "student-system",
-  storageBucket: "student-system.appspot.com",
-  messagingSenderId: "123456789",
-  appId: "1:123456789:web:abcdef"
+  apiKey: "AIzaSyDxPv0eVfHrnLNF1QyAkDusp0SvDLFy58o",
+  authDomain: "studentmanagesysuitm.firebaseapp.com",
+  projectId: "studentmanagesysuitm",
+  storageBucket: "studentmanagesysuitm.firebasestorage.app",
+  messagingSenderId: "614660333650",
+  appId: "1:614660333650:web:2fd205fd85d32a19eeff8b",
+  measurementId: "G-5RF3DS2813"
 };
 
 const app = initializeApp(firebaseConfig);
